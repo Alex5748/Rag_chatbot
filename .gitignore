@@ -1,0 +1,8 @@
+venv/
+env/
+rag/
+__pycache__/
+*.pyc
+.env
+.vscode/
+uploads/
